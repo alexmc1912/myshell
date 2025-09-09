@@ -1,0 +1,86 @@
+MYSHELL(1)                  General Commands Manual                 MYSHELL(1)
+
+NAME
+
+          myshell
+
+SYNOPSIS
+
+          myshell [command | file]
+
+DESCRIPTION
+
+          Myshell takes input from command line and executes those commands/processes.
+
+ARGUMENTS
+
+          Myshell is executed with: ./myshell
+
+INVOCATION
+
+          When a file isn't specified, my shell requests input from the user before executing the provided commands.
+
+USAGE
+
+          To interactively input and execute commands, run "./myshell" without any extra arguments. Alternatively, you can provide a batch file, and the commands will execute automatically
+
+COMMANDS
+
+          Here is a list of the built-in commands and thier functions.
+
+      cd  - change the current default directory. If the  argument is not present, report the current directory. If the directory does not exist an appropriate error should be reported. This command should also change the PWD environment variable.
+      clr - clear the screen.
+      dir  - list the contents of directory e.g. ls -al <directory>
+      environ - list all the environment strings
+      echo  - echo  on the display followed by a new line (multiple spaces/tabs may be reduced to a single space)
+      help - display the user manual using the more filter.  
+      pause - pause operation of the shell until 'Enter' is pressed
+      quit - quit the shell
+
+ENVIRONMENT
+
+          An environment variable's value is established externally to the program through functionality typically offered by the operating system or a microservice. At any given time, numerous environment variables can be generated and accessed for utilization; each environment variable comprises a name/value pairing.
+
+I/O REDIRECTION
+
+          I/O Redirection is a very useful feature available
+          in myshell. The following is an example of how to use I/O Redirection.
+
+                < filename    input from file               (command) < (input file)
+                > filename    output truncated to file      (command) > (output file)
+                >> filename   output appended to file       (command) >> (output file)
+
+          Can also combine input and output. For example:
+
+                (command) < (input file) >> (outputfile)
+
+BACKGROUND AND FOREGROUND PROCCESSES
+
+            When a foreground process is initiated, the shell pauses, awaiting the process's completion before presenting the user with another prompt.
+
+            Background processes, on the other hand, are launched immediately, allowing the user to promptly input commands again. These processes persist in the background until their execution concludes.
+
+            Background process is executed by adding '&' add end of line.
+
+REFERENCES
+            
+            Tanenbaum, A.S. and Bos, H. (2015) Modern Operating Systems. 4th Edition. Upper Saddle River, NJ: Pearson Education
+            Robbins, A. and Robbins, A. (2005) Learning the bash Shell. 3rd Edition. Sebastopol, CA: O'Reilly Media.
+            Love, R. (2010) Linux Kernel Development. 3rd Edition. Indianapolis, IN: Pearson Education.
+            
+            BASH and ZSH man Pages.		
+
+STATEMENT OF NON-PLAGIARISM
+
+
+            Name: Alex McSwiney
+
+            Student Number: 21381461
+
+            I acknowledge the University's stance on academic integrity violations and plagiarism.
+            I have read and comprehended the DCU Academic Integrity and Plagiarism Policy.
+            I accept any consequences that may result from this policy. In preparing this assignment, I have credited all sources 
+            of information, including facts, ideas, opinions, and viewpoints from external sources. 
+            Any direct quotes, or journal articles, internet sources, module texts, or any other references
+            are appropriately acknowledged and cited within the assignment's references section.
+            I accept that the material presented in this assignment is entirely my own work, except where I have referenced.
